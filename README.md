@@ -11,8 +11,8 @@ M.Sc. Candidate in Transportation Engineering & Mobility · Department of Civil,
 ### Selected Research Artifacts
 *Active research repositories are kept private prior to peer review and publication.*
 
-- **AuditBound** — Retrospective provenance auditing and nonparametric partial-identification bounds for censored GTFS-Realtime telemetry *(manuscript in preparation; reproducible code and replication artifacts to be archived on Zenodo upon publication)*.
-- **NL-TransitOps** — Serverless event-driven AWS data pipeline ingesting live GTFS-Realtime and meteorological feeds for urban transit weather-resilience analysis *(private research repository)*.
+- **`AuditBound`** — Retrospective provenance auditing and nonparametric partial-identification bounds for censored GTFS-Realtime telemetry *(manuscript in preparation; reproducible code and replication artifacts to be archived on Zenodo upon publication)*.
+- **`NL-TransitOps`** — Serverless event-driven AWS data pipeline ingesting live GTFS-Realtime and meteorological feeds for urban transit weather-resilience analysis *(private research repository)*.
 
 ### Links
 - **ORCID:** [0000-0002-3287-9801](https://orcid.org/0000-0002-3287-9801)
